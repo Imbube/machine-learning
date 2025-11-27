@@ -1,0 +1,254 @@
+text,label
+"Eu amei esse produto, muito bom!",positivo
+"Isso é horrível, odiei tudo",negativo
+"Qualidade excelente, recomendo",positivo
+"Terrível, não funciona",negativo
+"Péssimo atendimento, nunca mais",negativo
+"Gostei demais, perfeito",positivo
+text,label
+"Eu amei esse produto, muito bom!",positivo
+"Isso é horrível, odiei tudo",negativo
+"Qualidade excelente, recomendo",positivo
+"Terrível, não funciona",negativo
+"Péssimo atendimento, nunca mais volto",negativo
+"Gostei demais, perfeito",positivo
+"Muito bom, superou minhas expectativas",positivo
+"Produto de baixa qualidade, muito ruim",negativo
+"O atendimento foi ótimo, adorei",positivo
+"Não funcionou como esperado, decepção",negativo
+"A embalagem veio toda rasgada",negativo
+"Fiquei muito satisfeito com a compra",positivo
+"É melhor do que eu imaginava",positivo
+"Experiência péssima, não recomendo",negativo
+"O suporte resolveu meu problema rapidamente",positivo
+"Chegou atrasado e danificado",negativo
+"Preço justo, qualidade ótima",positivo
+"Nunca mais compro dessa marca",negativo
+"Funcionou perfeitamente!",positivo
+"Simplesmente maravilhoso",positivo
+"Uma porcaria total",negativo
+"Valeu muito a pena",positivo
+"Produto horrível, joguei dinheiro fora",negativo
+"Melhor compra que fiz esse ano",positivo
+"Atendeu todas as minhas expectativas",positivo
+"Muito ruim, não gostei mesmo",negativo
+"Sensacional, estou muito feliz",positivo
+"Lixo, não presta",negativo
+"Incrível qualidade",positivo
+"Uma decepção total",negativo
+"Excelente custo benefício",positivo
+"O pior produto que já comprei",negativo
+"Fiquei impressionado com a qualidade",positivo
+"Nada funciona, péssimo",negativo
+"Entrega rápida e produto ótimo",positivo
+"Chegou quebrado, muito ruim",negativo
+"Adorei, nota 10",positivo
+"Com certeza compraria de novo",positivo
+text,label
+"Eu amei esse produto, é maravilhoso!",positivo
+"Qualidade excelente, recomendo demais",positivo
+"Muito bom, super útil",positivo
+"Incrível, melhor compra do mês",positivo
+"Funcionou perfeitamente!",positivo
+"Adorei, superou minhas expectativas",positivo
+"Ótimo atendimento e produto excelente",positivo
+"Muito satisfeito com a compra",positivo
+"Produto perfeito, vale cada centavo",positivo
+"Sensacional, experiência ótima",positivo
+"Top demais, recomendo!",positivo
+"Chegou rápido e funciona muito bem",positivo
+"Acabamento impecável, muito bom",positivo
+"Fiquei impressionado com a qualidade",positivo
+"Excelente custo-benefício",positivo
+"Compra perfeita, recomendo muito",positivo
+"Me surpreendeu positivamente",positivo
+"Estou muito feliz com o produto",positivo
+"Qualidade acima da média",positivo
+"Gostei demais, nota 10",positivo
+"Atendeu todas as expectativas",positivo
+"Muito melhor do que eu imaginava",positivo
+"Simplesmente fantástico!",positivo
+"Compra maravilhosa",positivo
+"Entrega rápida e tudo certo",positivo
+"Perfeito, do jeito que eu queria",positivo
+"Excelente produto, uso todo dia",positivo
+"Vale muito a pena!",positivo
+"Funciona exatamente como descrito",positivo
+"Melhor experiência de compra",positivo
+"Material muito bom, super confiável",positivo
+"Produto incrível, recomendo",positivo
+"Excelente em todos os aspectos",positivo
+"A qualidade me surpreendeu",positivo
+"Melhor do que esperava",positivo
+"Sem palavras, perfeito",positivo
+"Produto de ótima qualidade",positivo
+"Entrega impecável e rápida",positivo
+"Voltarei a comprar com certeza",positivo
+"Produto excelente e funcional",positivo
+"Muito eficiente e prático",positivo
+"Fiquei apaixonado pelo produto",positivo
+"Superou completamente minhas expectativas",positivo
+"Produto muito bem feito",positivo
+"Recomendo de olhos fechados",positivo
+"O produto é mais bonito pessoalmente",positivo
+"Ótima compra, valeu a pena",positivo
+"Atendimento excelente, adorei",positivo
+"Ótimo desempenho",positivo
+"Material resistente e bonito",positivo
+"Tudo perfeito, adorei",positivo
+"Incrivelmente útil",positivo
+"Melhor investimento que fiz",positivo
+"A qualidade é impressionante",positivo
+"Funciona melhor do que o esperado",positivo
+"Produto de primeira linha",positivo
+"Qualidade 100%",positivo
+"Produto muito bom mesmo",positivo
+"Achei excelente",positivo
+"Estou muito contente",positivo
+"Ótima funcionalidade",positivo
+"Tudo chegou certo e bem embalado",positivo
+"Produto top, recomendo",positivo
+"Excelente acabamento",positivo
+"Muito bom e fácil de usar",positivo
+"Super prática, adorei",positivo
+"Excelente aquisição",positivo
+"Produto super top",positivo
+"Gostei muito, recomendo",positivo
+"O melhor produto que comprei esse ano",positivo
+"Amei demais!",positivo
+"Muito útil no dia a dia",positivo
+"Funciona que é uma beleza",positivo
+"Produto super confiável",positivo
+"Entrega rápida, ótimo",positivo
+"Vale cada centavo investido",positivo
+"Design bonito e moderno",positivo
+"Recomendo fortemente",positivo
+"Compra excelente",positivo
+"Muito satisfeito mesmo",positivo
+"Perfeito do início ao fim",positivo
+"Atendimento ótimo, adorei",positivo
+"Produto incrível",positivo
+"Nota 1000!",positivo
+"Maravilhoso",positivo
+"Perfeito",positivo
+"Excelente",positivo
+"Fantástico",positivo
+"Incrível",positivo
+"Gostei",positivo
+"Bom demais",positivo
+"Muito bom",positivo
+"Show de bola",positivo
+"Top",positivo
+"Ótimo",positivo
+"Perfeito demais",positivo
+"Compra nota 10",positivo
+"Entrega top",positivo
+"Sensacional",positivo
+"Maravilhoso, recomendo",positivo
+
+"Produto horrível, odiei!",negativo
+"Muito ruim, decepção total",negativo
+"Qualidade péssima, não recomendo",negativo
+"Nunca mais compro isso",negativo
+"Terrível, funciona muito mal",negativo
+"Experiência péssima",negativo
+"Lixo, não presta",negativo
+"Não funciona como prometido",negativo
+"Produto frágil e de baixa qualidade",negativo
+"Chegou quebrado, péssimo",negativo
+"O pior produto que já comprei",negativo
+"Totalmente decepcionante",negativo
+"Material fraco e mal feito",negativo
+"Joguei dinheiro fora",negativo
+"Atendimento horrível",negativo
+"Veio com defeito",negativo
+"Não recomendo para ninguém",negativo
+"Produto enganoso",negativo
+"Perdi meu dinheiro",negativo
+"Veio usado e danificado",negativo
+"Péssima qualidade",negativo
+"Produto totalmente inútil",negativo
+"Muito fraco, horrível",negativo
+"Arrependido da compra",negativo
+"Chegou atrasado e estragado",negativo
+"Nada funciona direito",negativo
+"Uso impossível, muito ruim",negativo
+"O cheiro é horrível",negativo
+"Construção fraca demais",negativo
+"Não vale nem metade do preço",negativo
+"Extremamente decepcionado",negativo
+"Veio diferente do anúncio",negativo
+"Funciona mal e porcamente",negativo
+"Não gostei, muito ruim",negativo
+"Não presta",negativo
+"Produto lixo",negativo
+"Horrível, não comprem",negativo
+"Péssimo produto",negativo
+"Desastre total",negativo
+"Qualidade zero",negativo
+"Nunca vi algo tão ruim",negativo
+"Não funciona",negativo
+"Decepcionante",negativo
+"Ridiculamente fraco",negativo
+"Produto mal acabado",negativo
+"Veio faltando peças",negativo
+"Quebrei na primeira semana",negativo
+"Não recomendo",negativo
+"Nível baixíssimo de qualidade",negativo
+"Terrível experiência",negativo
+"Muito abaixo do esperado",negativo
+"Inútil",negativo
+"Não vale nada",negativo
+"Lixo puro",negativo
+"Chegou todo arranhado",negativo
+"Produto péssimo",negativo
+"Péssimo custo-benefício",negativo
+"Completamente ruim",negativo
+"Não presta pra nada",negativo
+"Falha constante",negativo
+"Montagem horrível",negativo
+"Material vagabundo",negativo
+"Cheiro estranho e desagradável",negativo
+"Produto veio estragado",negativo
+"Muito frágil",negativo
+"Não corresponde ao anúncio",negativo
+"Pior experiência",negativo
+"Absurdo de ruim",negativo
+"Não dá pra usar",negativo
+"Extremamente frágil",negativo
+"Horrivelmente mal feito",negativo
+"Péssima experiência",negativo
+"Inaceitável",negativo
+"Não funcionou em nenhum momento",negativo
+"Veio com defeito sério",negativo
+"Arrependimento total",negativo
+"O manual é inútil",negativo
+"Funciona mal",negativo
+"Falha o tempo todo",negativo
+"Produto inútil",negativo
+"Montagem impossível",negativo
+"Cheirando mal",negativo
+"Acabamento vergonhoso",negativo
+"Qualidade ridícula",negativo
+"Total incompetência",negativo
+"Não entregaram tudo",negativo
+"Produto falso",negativo
+"Material terrível",negativo
+"Nojento",negativo
+"Ridículo",negativo
+"Péssimo",negativo
+"Horrível",negativo
+"Ruim demais",negativo
+"Terrível",negativo
+"Ruim",negativo
+"Uma porcaria",negativo
+"Deplorável",negativo
+"Amassado e quebrado",negativo
+"Muito ruim mesmo",negativo
+"Não funciona direito",negativo
+"Desastre total",negativo
+"Não compensa",negativo
+"Veio totalmente diferente",negativo
+"Sem condições de uso",negativo
+"Produto que engana",negativo
+"não gostei do produto",negativo
